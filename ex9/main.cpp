@@ -13,17 +13,19 @@ private:
         cout << "Player 1 (X)  -  Player 2 (O)" << endl;
         cout << endl;
 
-        cout << "   |   |   " << endl;
-        cout << " " << board[0] << " | " << board[1] << " | " << board[2] << endl;
-        cout << "___|___|___" << endl;
+        cout << "     ██     ██     " << endl;
+        cout << "  " << board[0] << "  ██  " << board[1] << "  ██  " << board[2] << "  " << endl;
+        cout << "     ██     ██     " << endl;
+        cout << "███████████████████" << endl;
 
-        cout << "   |   |   " << endl;
-        cout << " " << board[3] << " | " << board[4] << " | " << board[5] << endl;
-        cout << "___|___|___" << endl;
+        cout << "     ██     ██     " << endl;
+        cout << "  " << board[3] << "  ██  " << board[4] << "  ██  " << board[5] << "  " << endl;
+        cout << "     ██     ██     " << endl;
+        cout << "███████████████████" << endl;
 
-        cout << "   |   |   " << endl;
-        cout << " " << board[6] << " | " << board[7] << " | " << board[8] << endl;
-        cout << "   |   |   " << endl;
+        cout << "     ██     ██     " << endl;
+        cout << "  " << board[6] << "  ██  " << board[7] << "  ██  " << board[8] << "  " << endl;
+        cout << "     ██     ██     " << endl;
         cout << endl;
     }
 
